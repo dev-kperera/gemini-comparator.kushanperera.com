@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Model Comparator",
+  "description": "An advanced tool to upload a PDF, provide a prompt, and compare the outputs of up to two selected Gemini models side-by-side. Ideal for evaluating model performance on specific tasks.",
+  "requestFramePermissions": []
+}
