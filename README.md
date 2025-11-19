@@ -2,6 +2,8 @@
 
 This is a simple web application that allows you to compare the outputs of different Gemini models.
 
+![Screenshot](https://github.com/dev-kperera/gemini-comparator.kushanperera.com/blob/3977cee54da8c25291fbcb500fab39f89c320a81/model-comparator.jpeg)
+
 ## Technologies Used
 
 * **React:** A JavaScript library for building user interfaces.
